@@ -15,7 +15,9 @@ if [[ ! -d "$DIST_DIR" ]]; then
   exit 1
 fi
 
+DIST_DIR="$(cd "$DIST_DIR" && pwd)"
 mkdir -p "$OUT_DIR"
+OUT_DIR="$(cd "$OUT_DIR" && pwd)"
 WORK_DIR="$(mktemp -d)"
 trap 'rm -rf "$WORK_DIR"' EXIT
 
@@ -36,6 +38,8 @@ cp "$LINUX_PKG_DIR/insomniac.desktop" "$APPDIR/insomniac.desktop"
 cp "$LINUX_PKG_DIR/insomniac.desktop" "$APPDIR/usr/share/applications/insomniac.desktop"
 cp "$LINUX_PKG_DIR/io.github.asteng88.insomniac.metainfo.xml" \
    "$APPDIR/usr/share/metainfo/io.github.asteng88.insomniac.metainfo.xml"
+cp "$LINUX_PKG_DIR/io.github.asteng88.insomniac.metainfo.xml" \
+   "$APPDIR/usr/share/metainfo/insomniac.appdata.xml"
 
 # High-resolution icons (AppImage root icon + .DirIcon + full hicolor theme)
 cp "$ASSETS_DIR/icons/insomniac-256.png" "$APPDIR/insomniac.png"

@@ -15,7 +15,9 @@ if [[ ! -d "$DIST_DIR" ]]; then
   exit 1
 fi
 
+DIST_DIR="$(cd "$DIST_DIR" && pwd)"
 mkdir -p "$OUT_DIR"
+OUT_DIR="$(cd "$OUT_DIR" && pwd)"
 WORK_DIR="$(mktemp -d)"
 trap 'rm -rf "$WORK_DIR"' EXIT
 
@@ -24,10 +26,12 @@ mkdir -p "$TOPDIR"/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
 
 cat > "$TOPDIR/SPECS/insomniac.spec" <<EOF
 %global debug_package %{nil}
+%global _build_id_links none
 %global __brp_check_rpaths %{nil}
 %global __brp_strip %{nil}
 %global __brp_strip_comment_note %{nil}
 %global __brp_strip_static_archive %{nil}
+%global __brp_mangle_shebangs %{nil}
 AutoReqProv:    no
 
 Name:           insomniac
@@ -72,8 +76,8 @@ for sz in 16 24 32 48 64 128 256 512; do
     "%{buildroot}%{_datadir}/icons/hicolor/\${sz}x\${sz}/apps/insomniac.png"
 done
 
-install -D -m 0644 "${ROOT_DIR}/LICENSE" %{buildroot}%{_licensedir}/%{name}/LICENSE
-install -D -m 0644 "${ROOT_DIR}/README.md" %{buildroot}%{_docdir}/%{name}/README.md
+install -D -m 0644 "${ROOT_DIR}/LICENSE" %{buildroot}%{_datadir}/licenses/%{name}/LICENSE
+install -D -m 0644 "${ROOT_DIR}/README.md" %{buildroot}%{_datadir}/doc/%{name}/README.md
 
 %post
 if command -v update-desktop-database >/dev/null 2>&1; then
@@ -92,8 +96,8 @@ if command -v gtk-update-icon-cache >/dev/null 2>&1; then
 fi
 
 %files
-%license %{_licensedir}/%{name}/LICENSE
-%doc %{_docdir}/%{name}/README.md
+%{_datadir}/licenses/%{name}/LICENSE
+%{_datadir}/doc/%{name}/README.md
 /opt/insomniac
 %{_bindir}/insomniac
 %{_datadir}/applications/insomniac.desktop

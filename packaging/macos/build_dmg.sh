@@ -14,6 +14,8 @@ if [[ ! -d "$APP_BUNDLE" ]]; then
   exit 1
 fi
 
+APP_BUNDLE="$(cd "$APP_BUNDLE" && pwd)"
+
 if [[ ! -f "$ICNS_PATH" ]]; then
   echo "Error: High-resolution macOS icon not found at $ICNS_PATH" >&2
   exit 1
