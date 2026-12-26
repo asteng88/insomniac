@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Active coffee cup: 75% filled with coffee + bold rising steam, high contrast on dark & light KDE/GNOME panels -->
+  <defs>
+    <clipPath id="cup-interior">
+      <path d="M12 22 H42 V39 C42 46.2 36.2 51 27 51 C17.8 51 12 46.2 12 39 Z"/>
+    </clipPath>
+    <linearGradient id="coffee-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9954e"/>
+      <stop offset="22%" stop-color="#854d25"/>
+      <stop offset="100%" stop-color="#4a2812"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bold rising steam curls (dark halo + bright warm steam) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M18 17 C15 13 21 9 18 4" stroke="#15191f" stroke-width="6.2"/>
+    <path d="M27 16 C24 11.5 30 7.5 27 2.5" stroke="#15191f" stroke-width="6.4"/>
+    <path d="M36 17 C33 13 39 9 36 4" stroke="#15191f" stroke-width="6.2"/>
+
+    <path d="M18 17 C15 13 21 9 18 4" stroke="#ffe1a6" stroke-width="3.2"/>
+    <path d="M27 16 C24 11.5 30 7.5 27 2.5" stroke="#fff4da" stroke-width="3.4"/>
+    <path d="M36 17 C33 13 39 9 36 4" stroke="#ffe1a6" stroke-width="3.2"/>
+  </g>
+
+  <!-- Cup interior filled to 75% height -->
+  <g clip-path="url(#cup-interior)">
+    <rect x="11" y="29" width="32" height="23" fill="url(#coffee-fill)"/>
+    <ellipse cx="27" cy="29.5" rx="15" ry="2.6" fill="#f5c484"/>
+  </g>
+
+  <!-- Bold dark outer halo for crisp contrast on light panels -->
+  <path d="M10 21 H44 V39 C44 47.5 37.5 53 27 53 C16.5 53 10 47.5 10 39 Z"
+        fill="none" stroke="#15191f" stroke-width="8.2" stroke-linejoin="round"/>
+  <path d="M44 25 H49.5 C54.5 25 57.5 28.5 57.5 33.5 C57.5 38.5 54.5 42 49.5 42 H44"
+        fill="none" stroke="#15191f" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="7" y1="58" x2="47" y2="58" stroke="#15191f" stroke-width="7.2" stroke-linecap="round"/>
+
+  <!-- Bright white ceramic cup outline, handle, and saucer -->
+  <path d="M10 21 H44 V39 C44 47.5 37.5 53 27 53 C16.5 53 10 47.5 10 39 Z"
+        fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M44 25 H49.5 C54.5 25 57.5 28.5 57.5 33.5 C57.5 38.5 54.5 42 49.5 42 H44"
+        fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="7" y1="58" x2="47" y2="58" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round"/>
+</svg>

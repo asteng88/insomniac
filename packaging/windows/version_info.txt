@@ -1,0 +1,34 @@
+# UTF-8
+# PyInstaller Windows version resource metadata for Insomniac.exe
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'040904B0',
+          [
+            StringStruct(u'CompanyName', u'Station 88'),
+            StringStruct(u'FileDescription', u'Insomniac — System Tray Keep-Awake Utility'),
+            StringStruct(u'FileVersion', u'1.0.0.0'),
+            StringStruct(u'InternalName', u'Insomniac'),
+            StringStruct(u'LegalCopyright', u'MIT License — asteng88 (station88retro.com)'),
+            StringStruct(u'OriginalFilename', u'Insomniac.exe'),
+            StringStruct(u'ProductName', u'Insomniac'),
+            StringStruct(u'ProductVersion', u'1.0.0'),
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])])
+  ]
+)

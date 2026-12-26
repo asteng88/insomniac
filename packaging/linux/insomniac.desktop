@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Insomniac
+GenericName=Keep Awake Utility
+Comment=Keep your screen awake and prevent your computer from going to sleep
+Exec=insomniac --minimized
+Icon=insomniac
+Terminal=false
+Categories=Utility;
+Keywords=caffeine;awake;sleep;screen;coffee;inhibit;
+StartupNotify=false
+StartupWMClass=insomniac

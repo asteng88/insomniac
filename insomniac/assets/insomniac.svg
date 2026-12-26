@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0.08" y1="0.05" x2="0.92" y2="0.95">
+      <stop offset="0%" stop-color="#4e311d"/>
+      <stop offset="45%" stop-color="#2e1c11"/>
+      <stop offset="100%" stop-color="#140c07"/>
+    </linearGradient>
+    <radialGradient id="bg-glow" cx="0.48" cy="0.34" r="0.52">
+      <stop offset="0%" stop-color="#8b5a34" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#140c07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-highlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffebd2" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#ffe0b5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
+    </linearGradient>
+    <radialGradient id="saucer-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0a0503" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#0a0503" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0a0503" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="saucer-top" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e8eaee"/>
+      <stop offset="100%" stop-color="#c6cad2"/>
+    </linearGradient>
+    <linearGradient id="cup-body" x1="0.1" y1="0.15" x2="0.92" y2="0.85">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#f5f6f8"/>
+      <stop offset="75%" stop-color="#dde0e6"/>
+      <stop offset="100%" stop-color="#bfc4ce"/>
+    </linearGradient>
+    <linearGradient id="cup-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f9fb"/>
+      <stop offset="55%" stop-color="#d7dbe2"/>
+      <stop offset="100%" stop-color="#aeb4c0"/>
+    </linearGradient>
+    <radialGradient id="crema" cx="0.48" cy="0.45" r="0.55">
+      <stop offset="0%" stop-color="#e8ad6a"/>
+      <stop offset="55%" stop-color="#c67d3b"/>
+      <stop offset="88%" stop-color="#8b4d20"/>
+      <stop offset="100%" stop-color="#5c2f10"/>
+    </radialGradient>
+    <linearGradient id="steam-grad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#fff4df" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#f7d6a2" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#f2c98a" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle app tile -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg-glow)"/>
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="url(#rim-highlight)" stroke-width="3"/>
+
+  <!-- Soft shadow beneath saucer -->
+  <ellipse cx="256" cy="390" rx="154" ry="44" fill="url(#saucer-shadow)"/>
+
+  <!-- Porcelain saucer -->
+  <ellipse cx="256" cy="364" rx="142" ry="52" fill="#bfc4ce"/>
+  <ellipse cx="256" cy="356" rx="142" ry="50" fill="url(#saucer-top)"/>
+  <ellipse cx="256" cy="356" rx="88" ry="27" fill="#d3d7df" fill-opacity="0.72"/>
+
+  <!-- Mug handle -->
+  <path d="M342 246 H364 C394 246 410 264 410 288 C410 315 391 334 358 342 L334 347"
+        fill="none" stroke="url(#cup-handle)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M344 244 H364 C390 244 405 260 405 282"
+        fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Porcelain mug body -->
+  <path d="M158 228 H354 L344 334 C339 368 302 386 256 386 C210 386 173 368 168 334 Z"
+        fill="url(#cup-body)"/>
+  <!-- Subtle porcelain vertical highlight -->
+  <path d="M180 248 C182 292 186 332 200 362"
+        fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Rim & golden espresso crema -->
+  <ellipse cx="256" cy="228" rx="98" ry="34" fill="#f7f8fa"/>
+  <ellipse cx="256" cy="228" rx="86" ry="26" fill="#d5d9e0"/>
+  <ellipse cx="256" cy="232" rx="83" ry="23" fill="url(#crema)"/>
+  <ellipse cx="252" cy="231" rx="46" ry="11" fill="#f3c284" fill-opacity="0.34"/>
+  <!-- Inner rim highlight -->
+  <path d="M162 224 C172 202 210 194 256 194 C302 194 340 202 350 224"
+        fill="none" stroke="#ffffff" stroke-width="4" stroke-opacity="0.9"/>
+
+  <!-- Three luminous rising steam wisps -->
+  <g fill="none" stroke="url(#steam-grad)" stroke-linecap="round">
+    <path d="M220 206 C206 176 232 146 218 112" stroke-width="11"/>
+    <path d="M256 214 C272 170 232 132 256 76" stroke-width="14"/>
+    <path d="M292 204 C306 174 278 144 292 108" stroke-width="11"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.asteng88.insomniac</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Insomniac</name>
+  <summary>System tray keep-awake utility</summary>
+  <description>
+    <p>
+      Insomniac is a lightweight cross-platform system tray utility that keeps your
+      screen awake and prevents your computer from going to sleep with a single click.
+    </p>
+  </description>
+  <launchable type="desktop-id">insomniac.desktop</launchable>
+  <url type="homepage">https://github.com/asteng88/insomniac</url>
+  <developer id="io.github.asteng88">
+    <name>asteng88</name>
+  </developer>
+  <releases>
+    <release version="1.0.0" date="2026-12-26"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>
