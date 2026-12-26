@@ -69,7 +69,7 @@ install -D -m 0644 "${ASSETS_DIR}/insomniac.svg" \
 install -D -m 0644 "${ASSETS_DIR}/cup-empty.svg" \
   %{buildroot}%{_datadir}/icons/hicolor/scalable/status/insomniac-cup-empty.svg
 install -D -m 0644 "${ASSETS_DIR}/cup-full-steam.svg" \
-  %{buildroot}%{_datadir}/icons/hicolor/scalable/status/insomniac-cup-active.svg"
+  %{buildroot}%{_datadir}/icons/hicolor/scalable/status/insomniac-cup-active.svg
 
 for sz in 16 24 32 48 64 128 256 512; do
   install -D -m 0644 "${ASSETS_DIR}/icons/insomniac-\${sz}.png" \
