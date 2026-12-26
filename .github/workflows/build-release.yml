@@ -106,7 +106,7 @@ jobs:
           Get-ChildItem release-artifacts
 
       - name: Upload Windows artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: insomniac-windows-x64
           path: release-artifacts/*
@@ -165,7 +165,7 @@ jobs:
           ls -lh release-artifacts
 
       - name: Upload macOS artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: insomniac-macos-${{ matrix.arch }}
           path: release-artifacts/*.dmg
@@ -233,7 +233,7 @@ jobs:
           rpm -qlp "release-artifacts/insomniac-${VER}-1.x86_64.rpm" | grep -q "hicolor/scalable/apps/insomniac.svg"
 
       - name: Upload Linux artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: insomniac-linux-x86_64
           path: release-artifacts/*
