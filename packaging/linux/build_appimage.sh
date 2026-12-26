@@ -38,8 +38,6 @@ cp "$LINUX_PKG_DIR/insomniac.desktop" "$APPDIR/insomniac.desktop"
 cp "$LINUX_PKG_DIR/insomniac.desktop" "$APPDIR/usr/share/applications/insomniac.desktop"
 cp "$LINUX_PKG_DIR/io.github.asteng88.insomniac.metainfo.xml" \
    "$APPDIR/usr/share/metainfo/io.github.asteng88.insomniac.metainfo.xml"
-cp "$LINUX_PKG_DIR/io.github.asteng88.insomniac.metainfo.xml" \
-   "$APPDIR/usr/share/metainfo/insomniac.appdata.xml"
 
 # High-resolution icons (AppImage root icon + .DirIcon + full hicolor theme)
 cp "$ASSETS_DIR/icons/insomniac-256.png" "$APPDIR/insomniac.png"
